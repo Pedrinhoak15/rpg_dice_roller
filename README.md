@@ -7,7 +7,6 @@ O aplicativo permite escolher diferentes tipos de dados, realizar rolagens, adic
 ## Integrantes
 
 - Pedro Lucas Matos Silva 
-- José Mario P. Junior  
 - Alice Santana da Silva
 ## Funcionalidades
 
