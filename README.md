@@ -6,8 +6,8 @@ O aplicativo permite escolher diferentes tipos de dados, realizar rolagens, adic
 
 ## Integrantes
 
-- Pedro Lucas Matos Silva 
-- Alice Santana da Silva
+- Pedro Lucas Matos Silva RA :2025108630
+- Alice Santana da Silva  RA :2025102448
 ## Funcionalidades
 
 - Rolagem de dados d4, d6, d8, d10, d12, d20 e d100
